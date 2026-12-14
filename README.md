@@ -21,6 +21,12 @@ Goto the [charge pump](chargepump/README.md) section.
 
 # HD44780
 
+## BIGHEX
+
+![bighex7seg](/bighex/doc/bighex.png)
+
+Checkout [BIGHEX README](/bighex/README.md).
+
 ## Lower-case characters
 
 ![lower-case](assets/img/letters.gif)
