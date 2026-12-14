@@ -5,7 +5,9 @@ Unsorted screens, games, fun, code, schematics
 
 The WS2812 and others are addressable leds that are available in RGB(W) and use one wire to control. It allows building large arrays of leds.
 
-The timing is strict, but todays microcontrollers are perfectly able to control them. See [adressable leds](/leds/)
+![leds](/leds/doc/lettherebeleds.png)
+
+The timing is strict, but todays microcontrollers are perfectly able to control them. See [addressable leds](/leds/)
 
 # Encoders
 
